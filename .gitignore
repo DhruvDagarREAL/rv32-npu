@@ -1,0 +1,30 @@
+# Local environments, Python caches and simulation builds
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+sim_build/
+obj_dir/
+
+# Private workspace state and local release metadata
+/.release-git/
+/.aws/
+/.codex/
+/.agents/
+.env
+.env.*
+
+# Git cannot filter by size. Ignore new traces by default and retain
+# the two verified release traces below 25 MB.
+*.vcd
+*.vcd.gz
+*.fst
+*.fst.gz
+*.ghw
+*.fsdb
+*.wlf
+*.vpd
+*.lxt
+*.lxt2
+!/reports/systolic_array.vcd
+!/reports/mlp.fst

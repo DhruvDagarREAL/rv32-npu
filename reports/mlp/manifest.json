@@ -1,0 +1,89 @@
+{
+  "input_shape": [
+    8,
+    16
+  ],
+  "images": {
+    "input": {
+      "address": 16384,
+      "local": 256,
+      "size": 128
+    },
+    "weights0": {
+      "address": 16512,
+      "local": 384,
+      "size": 512
+    },
+    "bias0": {
+      "address": 17024,
+      "local": 896,
+      "size": 128
+    },
+    "output0": {
+      "address": 17152,
+      "local": 1024,
+      "size": 256
+    },
+    "weights1": {
+      "address": 17408,
+      "local": 1280,
+      "size": 512
+    },
+    "bias1": {
+      "address": 17920,
+      "local": 1792,
+      "size": 64
+    },
+    "output1": {
+      "address": 17984,
+      "local": 1856,
+      "size": 128
+    },
+    "weights2": {
+      "address": 18112,
+      "local": 1984,
+      "size": 128
+    },
+    "bias2": {
+      "address": 18240,
+      "local": 2112,
+      "size": 32
+    },
+    "output2": {
+      "address": 18272,
+      "local": 2144,
+      "size": 64
+    }
+  },
+  "outputs": [
+    {
+      "name": "output0",
+      "shape": [
+        8,
+        32
+      ],
+      "shift": 5,
+      "relu": true
+    },
+    {
+      "name": "output1",
+      "shape": [
+        8,
+        16
+      ],
+      "shift": 5,
+      "relu": true
+    },
+    {
+      "name": "output2",
+      "shape": [
+        8,
+        8
+      ],
+      "shift": 5,
+      "relu": false
+    }
+  ],
+  "program_bytes": 1060,
+  "scratchpad_bytes": 2208
+}

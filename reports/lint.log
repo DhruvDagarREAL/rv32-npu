@@ -1,0 +1,68 @@
+Lint ai_isa_decode
+- V e r i l a t i o n   R e p o r t: Verilator 5.055 devel rev v5.054-660-gae4ea92eb (mod)
+- Verilator: Built from 0.709 MB sources in 19 modules, into 0.015 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.023 s (elab=0.004, cvt=0.002, bld=0.000); cpu 0.023 s on 1 threads; allocated 24.023 MB
+Lint pe
+- V e r i l a t i o n   R e p o r t: Verilator 5.055 devel rev v5.054-660-gae4ea92eb (mod)
+- Verilator: Built from 0.709 MB sources in 19 modules, into 0.025 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.021 s (elab=0.004, cvt=0.004, bld=0.000); cpu 0.023 s on 1 threads; allocated 24.047 MB
+Lint skew_fifo
+- V e r i l a t i o n   R e p o r t: Verilator 5.055 devel rev v5.054-660-gae4ea92eb (mod)
+- Verilator: Built from 0.709 MB sources in 19 modules, into 0.019 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.030 s (elab=0.007, cvt=0.004, bld=0.000); cpu 0.032 s on 1 threads; allocated 24.113 MB
+Lint systolic_array
+- V e r i l a t i o n   R e p o r t: Verilator 5.055 devel rev v5.054-660-gae4ea92eb (mod)
+- Verilator: Built from 0.709 MB sources in 19 modules, into 0.403 MB in 6 C++ files needing 0.000 MB
+- Verilator: Walltime 0.143 s (elab=0.019, cvt=0.105, bld=0.000); cpu 0.154 s on 1 threads; allocated 29.957 MB
+Lint sram_bank
+- V e r i l a t i o n   R e p o r t: Verilator 5.055 devel rev v5.054-660-gae4ea92eb (mod)
+- Verilator: Built from 0.709 MB sources in 19 modules, into 0.023 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.022 s (elab=0.004, cvt=0.005, bld=0.000); cpu 0.024 s on 1 threads; allocated 23.547 MB
+Lint scratchpad
+- V e r i l a t i o n   R e p o r t: Verilator 5.055 devel rev v5.054-660-gae4ea92eb (mod)
+- Verilator: Built from 0.709 MB sources in 19 modules, into 0.932 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.101 s (elab=0.015, cvt=0.061, bld=0.000); cpu 0.109 s on 1 threads; allocated 27.109 MB
+Lint dma_engine
+- V e r i l a t i o n   R e p o r t: Verilator 5.055 devel rev v5.054-660-gae4ea92eb (mod)
+- Verilator: Built from 0.709 MB sources in 19 modules, into 0.047 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.025 s (elab=0.005, cvt=0.006, bld=0.000); cpu 0.027 s on 1 threads; allocated 24.039 MB
+Lint vector_unit
+- V e r i l a t i o n   R e p o r t: Verilator 5.055 devel rev v5.054-660-gae4ea92eb (mod)
+- Verilator: Built from 0.709 MB sources in 19 modules, into 0.048 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.023 s (elab=0.005, cvt=0.004, bld=0.000); cpu 0.024 s on 1 threads; allocated 24.164 MB
+Lint alu
+- V e r i l a t i o n   R e p o r t: Verilator 5.055 devel rev v5.054-660-gae4ea92eb (mod)
+- Verilator: Built from 0.709 MB sources in 19 modules, into 0.018 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.019 s (elab=0.003, cvt=0.003, bld=0.000); cpu 0.020 s on 1 threads; allocated 23.859 MB
+Lint register_file
+- V e r i l a t i o n   R e p o r t: Verilator 5.055 devel rev v5.054-660-gae4ea92eb (mod)
+- Verilator: Built from 0.709 MB sources in 19 modules, into 0.037 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.027 s (elab=0.009, cvt=0.005, bld=0.000); cpu 0.030 s on 1 threads; allocated 24.199 MB
+Lint cpu_core
+- V e r i l a t i o n   R e p o r t: Verilator 5.055 devel rev v5.054-660-gae4ea92eb (mod)
+- Verilator: Built from 0.709 MB sources in 19 modules, into 0.175 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.038 s (elab=0.008, cvt=0.013, bld=0.000); cpu 0.041 s on 1 threads; allocated 24.496 MB
+Lint acc_command_fifo
+- V e r i l a t i o n   R e p o r t: Verilator 5.055 devel rev v5.054-660-gae4ea92eb (mod)
+- Verilator: Built from 0.709 MB sources in 19 modules, into 0.027 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.024 s (elab=0.006, cvt=0.003, bld=0.000); cpu 0.026 s on 1 threads; allocated 23.977 MB
+Lint acc_scoreboard
+- V e r i l a t i o n   R e p o r t: Verilator 5.055 devel rev v5.054-660-gae4ea92eb (mod)
+- Verilator: Built from 0.709 MB sources in 19 modules, into 0.049 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.020 s (elab=0.003, cvt=0.005, bld=0.000); cpu 0.022 s on 1 threads; allocated 24.047 MB
+Lint acc_controller
+- V e r i l a t i o n   R e p o r t: Verilator 5.055 devel rev v5.054-660-gae4ea92eb (mod)
+- Verilator: Built from 0.709 MB sources in 19 modules, into 0.123 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.026 s (elab=0.005, cvt=0.008, bld=0.000); cpu 0.028 s on 1 threads; allocated 24.184 MB
+Lint acc_stream_port
+- V e r i l a t i o n   R e p o r t: Verilator 5.055 devel rev v5.054-660-gae4ea92eb (mod)
+- Verilator: Built from 0.709 MB sources in 19 modules, into 0.033 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.024 s (elab=0.003, cvt=0.008, bld=0.000); cpu 0.026 s on 1 threads; allocated 24.031 MB
+Lint system_bus
+- V e r i l a t i o n   R e p o r t: Verilator 5.055 devel rev v5.054-660-gae4ea92eb (mod)
+- Verilator: Built from 0.709 MB sources in 19 modules, into 0.041 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.020 s (elab=0.004, cvt=0.003, bld=0.000); cpu 0.021 s on 1 threads; allocated 23.984 MB
+Lint ai_soc_top
+- V e r i l a t i o n   R e p o r t: Verilator 5.055 devel rev v5.054-660-gae4ea92eb (mod)
+- Verilator: Built from 0.709 MB sources in 19 modules, into 1.787 MB in 4 C++ files needing 0.000 MB
+- Verilator: Walltime 0.386 s (elab=0.043, cvt=0.303, bld=0.000); cpu 0.417 s on 1 threads; allocated 36.109 MB

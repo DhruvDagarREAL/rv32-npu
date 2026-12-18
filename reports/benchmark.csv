@@ -1,0 +1,2 @@
+cycles,instructions,scalar_retired,scalar_stalls,active_cycles,compute_cycles,mac_count,dma_bytes,dma_stalls,conflict_cycles,bank_stalls,queue_stalls,dispatch_stalls,vector_ops,theoretical_macs_per_cycle,observed_peak_macs_per_cycle,compute_utilization_pct,program_utilization_pct,macs_per_cycle,samples_per_cycle,cycles_per_sample
+4523,263,209,3541,4270,396,9216,1952,1251,12,796,1677,3463,1280,64,48,36.36363636363637,3.1837276144152113,2.037585673225735,0.0017687375635640063,565.375

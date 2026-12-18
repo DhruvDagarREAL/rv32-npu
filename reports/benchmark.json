@@ -1,0 +1,23 @@
+{
+  "cycles": 4523,
+  "instructions": 263,
+  "scalar_retired": 209,
+  "scalar_stalls": 3541,
+  "active_cycles": 4270,
+  "compute_cycles": 396,
+  "mac_count": 9216,
+  "dma_bytes": 1952,
+  "dma_stalls": 1251,
+  "conflict_cycles": 12,
+  "bank_stalls": 796,
+  "queue_stalls": 1677,
+  "dispatch_stalls": 3463,
+  "vector_ops": 1280,
+  "theoretical_macs_per_cycle": 64,
+  "observed_peak_macs_per_cycle": 48,
+  "compute_utilization_pct": 36.36363636363637,
+  "program_utilization_pct": 3.1837276144152113,
+  "macs_per_cycle": 2.037585673225735,
+  "samples_per_cycle": 0.0017687375635640063,
+  "cycles_per_sample": 565.375
+}

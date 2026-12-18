@@ -1,0 +1,65 @@
+{
+  "input_shape": [
+    9,
+    11
+  ],
+  "images": {
+    "input": {
+      "address": 16384,
+      "local": 256,
+      "size": 256
+    },
+    "weights0": {
+      "address": 16640,
+      "local": 512,
+      "size": 256
+    },
+    "bias0": {
+      "address": 16896,
+      "local": 768,
+      "size": 64
+    },
+    "output0": {
+      "address": 16960,
+      "local": 832,
+      "size": 256
+    },
+    "weights1": {
+      "address": 17216,
+      "local": 1088,
+      "size": 128
+    },
+    "bias1": {
+      "address": 17344,
+      "local": 1216,
+      "size": 32
+    },
+    "output1": {
+      "address": 17376,
+      "local": 1248,
+      "size": 128
+    }
+  },
+  "outputs": [
+    {
+      "name": "output0",
+      "shape": [
+        9,
+        13
+      ],
+      "shift": 5,
+      "relu": true
+    },
+    {
+      "name": "output1",
+      "shape": [
+        9,
+        5
+      ],
+      "shift": 5,
+      "relu": false
+    }
+  ],
+  "program_bytes": 756,
+  "scratchpad_bytes": 1376
+}
